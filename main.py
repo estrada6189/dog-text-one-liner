@@ -7,7 +7,7 @@ Writes one text message, as if sent by a dog with a phone, to entry.txt.
 import os
 from pathlib import Path
 
-LINE = "You cried in the kitchen Tuesday and gave me half a meatball. I have not told the cat. I will trade silence for the other half."
+LINE = "Tuesday, 11:48 p.m., kitchen: you cried and gave me half a meatball. I have not told the cat. Silence costs the other half."
 
 
 def main() -> None:
